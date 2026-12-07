@@ -1,8 +1,8 @@
 {
-  "iana_version": "2026120600",
-  "iana_last_updated": "Sun Dec  6 07:07:01 2026 UTC",
-  "psl_version": "2026-12-05_15-43-10_UTC",
+  "iana_version": "2026120700",
+  "iana_last_updated": "Mon Dec  7 07:07:01 2026 UTC",
+  "psl_version": "2026-12-07_11-29-04_UTC",
   "psl_last_updated": null,
   "tld_count": 1435,
-  "psl_count": 10556
+  "psl_count": 10563
 }
